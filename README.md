@@ -16,7 +16,7 @@
 
 ---
 
-### 📊 The Stats
+### The Stats
 
 <div align="center">
 
