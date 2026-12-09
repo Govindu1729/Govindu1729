@@ -34,7 +34,7 @@
 
 ---
 
-### 🫀 About
+### About
 
 I'm **Srimaan** — an indie developer at **IIT Gandhinagar** building self-hosted LLM infrastructure, agentic runtimes, and the occasional weird web thing.
 
@@ -44,7 +44,7 @@ I like systems that stay up, agents that don't hallucinate their way into produc
 
 ---
 
-### 🏗️ Projects
+### Projects
 
 <div align="center">
 
@@ -52,43 +52,42 @@ I like systems that stay up, agents that don't hallucinate their way into produc
 | :--- | :--- | :--- |
 | **flair2** | `vLLM` `FastAPI` `SQLite` | Self-hosted Qwen on dual L40S GPUs. Event‑sourced agent runs. |
 | **zen extension** | `Rust` `Next.js` | MCP‑native browser extension with ScreenCaptureKit. |
-| **smarts spend** | `Next.js` `Supabase` `Gemini` | Finance PWA with push notifications and AI insights. |
+| **smartspend** | `Next.js` `Supabase` `Gemini` | Finance PWA with push notifications and AI insights. |
 | **campus infra mgmt** | `Next.js` `MySQL` `Prisma` | IITGN platform: event scheduling, RBAC, FullCalendar. |
 | **indicbench** | `Next.js` `Bun` `Prisma` | Multilingual LLM evaluation toolkit with leaderboards. |
 | **IITGN academic tracker** | `React` `MongoDB` | Course/CPI tracker with bulk IMS import. |
 | **IITGN walk** | `TypeScript` | Interactive campus navigation. |
+| **privacy-audit** | `Python` `PyTorch` | Research: does DRO's fairness benefit hide a membership-inference cost? (with DP-SGD, 420 runs, 3 datasets) |
 
 </div>
 
-### 🌍 Contributions
+### Contributions
 
-I fork, patch, and upstream to major libraries:
+I fork, patch, and upstream. Real open PRs out there right now:
 
-<div align="center">
-
-  ![LangChain](https://img.shields.io/badge/langchain-0.1.x-003366?style=for-the-badge&logo=python&logoColor=white)
-  ![FastAPI](https://img.shields.io/badge/fastapi-0.109-009688?style=for-the-badge&logo=python&logoColor=white)
-  ![Transformers](https://img.shields.io/badge/transformers-4.36-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-  ![Textual](https://img.shields.io/badge/textual-0.41-27272a?style=for-the-badge&logo=python&logoColor=00E5FF)
-  ![Requests](https://img.shields.io/badge/requests-2.31-FFA500?style=for-the-badge&logo=python&logoColor=white)
-  ![Rich](https://img.shields.io/badge/rich-13.7-242424?style=for-the-badge&logo=python&logoColor=white)
-  ![InsIIT](https://img.shields.io/badge/insiit-next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-
-</div>
+| Repo | What I sent upstream |
+| :--- | :--- |
+| [OpenSource-IITGn/tech-council](https://github.com/OpenSource-IITGn/tech-council) | Admin auth on unprotected API routes, Firestore data migration, club logos |
+| [OpenSource-IITGn/metaiitgn](https://github.com/OpenSource-IITGn/metaiitgn) | Docs pages (clubs, council resources), search-highlight fix |
+| [chuanqisun/spaceship](https://github.com/chuanqisun/spaceship) | SSE parsing robustness, error handling, viewport meta tags, reduced-motion a11y |
+| [pclubiitk/IITK-Mail-Client](https://github.com/pclubiitk/IITK-Mail-Client) | Copy-to-clipboard, default signatures |
+| [NikolayDA/picture_helper](https://github.com/NikolayDA/picture_helper) | Docstring precision fixes |
+| [tratto-email/tratto](https://github.com/tratto-email/tratto) | Inbound email docs |
+| [vipulSP2108/CampusDigitalInfra](https://github.com/vipulSP2108/CampusDigitalInfra) | Security hardening: auth bypasses, signed session cookies, rate limiting |
 
 ---
 
-### ⚡ Highlights
+### Highlights
 
-* 🧠 Deployed 27B models with tensor parallelism on dual L40S GPUs (air‑gapped)
-* 🪄 Built an MCP‑native browser extension with uncommon tooling
-* 🏗️ Shipped live campus platforms serving IITGN students
-* 🌍 Created IndicBench (one of the first open‑source Indian‑language AI benchmarks)
-* 🔧 Actively contributing to upstream AI/ML libraries
+* Deployed 27B models with tensor parallelism on dual L40S GPUs (air-gapped)
+* Built an MCP-native browser extension with ScreenCaptureKit
+* Shipped live campus platforms serving IITGN students
+* Created IndicBench (one of the first open-source Indian-language AI benchmarks)
+* Research on the fairness–privacy collision in DP-SGD, under way with Prof. Manisha Padala
 
 ---
 
-### 🤝 Availability
+### Availability
 
 Open to collabs on systems, open-source, and campus tech.
 
