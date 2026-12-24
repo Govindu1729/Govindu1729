@@ -42,6 +42,8 @@ I like systems that stay up, agents that don't hallucinate their way into produc
 
 > **Philosophy:** sometimes it works. when it doesn't, I read the source. this profile is a work in progress — much like every other indie project.
 
+> **On naming:** some projects here got renamed for a reason. a course project called "software tools and techniques" became **urbannest**. a photo-merge game called "photographic puzzle" became **memory merge**. a paper about privacy became **the privacy price of fairness**. names matter — if the work has soul, the repo should show it.
+
 ---
 
 ### Projects
@@ -50,14 +52,18 @@ I like systems that stay up, agents that don't hallucinate their way into produc
 
 | Project | Stack | Details |
 | :--- | :--- | :--- |
-| **flair2** | `vLLM` `FastAPI` `SQLite` | Self-hosted Qwen on dual L40S GPUs. Event‑sourced agent runs. |
-| **zen extension** | `Rust` `Next.js` | MCP‑native browser extension with ScreenCaptureKit. |
-| **smartspend** | `Next.js` `Supabase` `Gemini` | Finance PWA with push notifications and AI insights. |
-| **campus infra mgmt** | `Next.js` `MySQL` `Prisma` | IITGN platform: event scheduling, RBAC, FullCalendar. |
-| **indicbench** | `Next.js` `Bun` `Prisma` | Multilingual LLM evaluation toolkit with leaderboards. |
-| **IITGN academic tracker** | `React` `MongoDB` | Course/CPI tracker with bulk IMS import. |
-| **IITGN walk** | `TypeScript` | Interactive campus navigation. |
-| **privacy-audit** | `Python` `PyTorch` | Research: does DRO's fairness benefit hide a membership-inference cost? (with DP-SGD, 420 runs, 3 datasets) |
+| [private-agent-infrastructure](https://github.com/Govindu1729/private-agent-infrastructure) | `vLLM` `FastAPI` `SQLite` | Self-hosted Qwen 27B on dual L40S GPUs, air-gapped. Event‑sourced agent runs, sandboxed tools. |
+| [zen-agentic-ai-extension](https://github.com/Govindu1729/Zen-Agentic-AI-Extension) | `Rust` `JS` | MCP‑native browser extension for Zen, ScreenCaptureKit integration. |
+| [smartspend](https://github.com/Govindu1729/smartspend) | `Next.js` `Supabase` `Gemini` | Finance PWA with push notifications and AI insights. |
+| [indicbench](https://github.com/Govindu1729/indicbench) | `Next.js` `Bun` `Prisma` | India-centric LLM eval platform — live leaderboard, cost-aware scoring, eval API. |
+| [urbannest](https://github.com/Govindu1729/urbannest) | `scikit-learn` `Streamlit` `Docker` | Rent-prediction pipeline — Bayesian vs random vs grid search, served as an ML API. |
+| [privacy-price-of-fairness](https://github.com/Govindu1729/privacy-price-of-fairness) | `Python` `PyTorch` | Research: does DRO's fairness benefit hide a membership-inference cost? (DP-SGD, 420 runs, 3 datasets) |
+| [say-less-learn-more](https://github.com/Govindu1729/say-less-learn-more) | `PyTorch` | Cooperative multi-agent exploration under a communication budget — MAPPO + VQ-STE comm bottleneck. |
+| [memory-merge](https://github.com/Govindu1729/memory-merge) | `Next.js` `Web Audio` | Cozy 2048-style photo-merge puzzle, static-exportable to GitHub Pages. |
+| [playlist-liberator](https://github.com/Govindu1729/playlist-liberator) | `Python` `Playwright` | Free Spotify → Apple Music migration, no API keys, no Premium. |
+| [IITGN-Walk](https://github.com/Govindu1729/IITGN-Walk) | `TypeScript` | Campus navigation intelligence with learned travel-time predictions. |
+| [iitgn-academic-tracker](https://github.com/Govindu1729/iitgn-academic-tracker) | `React` `MongoDB` | Course/CPI tracker with degree baskets and bulk IMS import. |
+| [centralign-intern](https://github.com/Govindu1729/centralign-intern) | `Python` `Playwright` | Autonomous invoice-processing agent — LLM extraction, portal submission. |
 
 </div>
 
@@ -80,9 +86,9 @@ I fork, patch, and upstream. Real open PRs out there right now:
 ### Highlights
 
 * Deployed 27B models with tensor parallelism on dual L40S GPUs (air-gapped)
-* Built an MCP-native browser extension with ScreenCaptureKit
+* Built an MCP-native browser extension with ScreenCaptureKit and a Rust native host
+* Shipped IndicBench with a live leaderboard, cost-aware scoring, and a self-serve eval API
 * Shipped live campus platforms serving IITGN students
-* Created IndicBench (one of the first open-source Indian-language AI benchmarks)
 * Research on the fairness–privacy collision in DP-SGD, under way with Prof. Manisha Padala
 
 ---
