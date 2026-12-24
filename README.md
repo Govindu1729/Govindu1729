@@ -42,7 +42,7 @@ I like systems that stay up, agents that don't hallucinate their way into produc
 
 > **Philosophy:** sometimes it works. when it doesn't, I read the source. this profile is a work in progress — much like every other indie project.
 
-> **On naming:** some projects here got renamed for a reason. a course project called "software tools and techniques" became **urbannest**. a photo-merge game called "photographic puzzle" became **memory merge**. a paper about privacy became **the privacy price of fairness**. names matter — if the work has soul, the repo should show it.
+> **On naming:** some projects here got renamed for a reason. a photo-merge game called "photographic puzzle" became **memory merge**, a playlist migration tool became **playlist liberator**. names matter — if the work has soul, the repo should show it. the rest stay as they are: coursework is coursework.
 
 ---
 
@@ -56,9 +56,9 @@ I like systems that stay up, agents that don't hallucinate their way into produc
 | [zen-agentic-ai-extension](https://github.com/Govindu1729/Zen-Agentic-AI-Extension) | `Rust` `JS` | MCP‑native browser extension for Zen, ScreenCaptureKit integration. |
 | [smartspend](https://github.com/Govindu1729/smartspend) | `Next.js` `Supabase` `Gemini` | Finance PWA with push notifications and AI insights. |
 | [indicbench](https://github.com/Govindu1729/indicbench) | `Next.js` `Bun` `Prisma` | India-centric LLM eval platform — live leaderboard, cost-aware scoring, eval API. |
-| [urbannest](https://github.com/Govindu1729/urbannest) | `scikit-learn` `Streamlit` `Docker` | Rent-prediction pipeline — Bayesian vs random vs grid search, served as an ML API. |
-| [privacy-price-of-fairness](https://github.com/Govindu1729/privacy-price-of-fairness) | `Python` `PyTorch` | Research: does DRO's fairness benefit hide a membership-inference cost? (DP-SGD, 420 runs, 3 datasets) |
-| [say-less-learn-more](https://github.com/Govindu1729/say-less-learn-more) | `PyTorch` | Cooperative multi-agent exploration under a communication budget — MAPPO + VQ-STE comm bottleneck. |
+| [software-tools-techniques-for-ai](https://github.com/Govindu1729/Software-Tools-Techniques-for-AI---mini-project) | `scikit-learn` `Streamlit` `Docker` | Rent-prediction pipeline — Bayesian vs random vs grid search, served as an ML API. |
+| [privacy-audit-dro-dpsgd](https://github.com/Govindu1729/privacy-audit-dro-dpsgd) | `Python` `PyTorch` | Research: does DRO's fairness benefit hide a membership-inference cost? (DP-SGD, 420 runs, 3 datasets) |
+| [cce-multi-agent-exploration](https://github.com/Govindu1729/cce-multi-agent-exploration) | `PyTorch` | Cooperative multi-agent exploration under a communication budget — MAPPO + VQ-STE comm bottleneck. |
 | [memory-merge](https://github.com/Govindu1729/memory-merge) | `Next.js` `Web Audio` | Cozy 2048-style photo-merge puzzle, static-exportable to GitHub Pages. |
 | [playlist-liberator](https://github.com/Govindu1729/playlist-liberator) | `Python` `Playwright` | Free Spotify → Apple Music migration, no API keys, no Premium. |
 | [IITGN-Walk](https://github.com/Govindu1729/IITGN-Walk) | `TypeScript` | Campus navigation intelligence with learned travel-time predictions. |
