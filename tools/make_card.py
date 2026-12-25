@@ -11,13 +11,17 @@ Knobs you can play with:
     --cols N      ASCII resolution (columns). Higher = more detail, wider card.
     --avatar PATH source image (default: avatar_src.png at repo root)
     --theme both  which variants to write (dark|light|both)
+    --preview     open a local page showing BOTH themes side by side
+                  (no need to flip GitHub's theme to check changes)
 
 Requires: Pillow (python3 -m venv /tmp/venv && /tmp/venv/bin/pip install pillow)
-Run with: /tmp/venv/bin/python tools/make_card.py --cols 130
+Run with: /tmp/venv/bin/python tools/make_card.py --cols 130 --preview
 """
 import argparse
 import html
 import os
+import subprocess
+import tempfile
 
 try:
     from PIL import Image
@@ -145,23 +149,61 @@ def build_svg(theme, art_lines):
     return "\n".join(p)
 
 
+def open_preview(wrote):
+    """Write a temp HTML showing dark+light cards stacked on GitHub-like
+    backgrounds and open it in the default browser."""
+    dark = open(wrote["dark"]).read() if "dark" in wrote else ""
+    light = open(wrote["light"]).read() if "light" in wrote else ""
+    page = f"""<!DOCTYPE html><html><head><meta charset="utf-8">
+<title>card preview — both themes</title>
+<style>
+  body {{ margin:0; font-family:-apple-system,'Segoe UI',sans-serif; }}
+  section {{ padding:28px; }}
+  .dark  {{ background:#0d1117; }}
+  .light {{ background:#ffffff; }}
+  h3 {{ font-family:ui-monospace,Menlo,monospace; font-size:13px; margin:0 0 14px; }}
+  .dark h3  {{ color:#7d8590; }}
+  .light h3 {{ color:#57606a; }}
+  svg {{ max-width:100%; height:auto; }}
+</style></head><body>
+<section class="dark"><h3>GitHub — dark theme</h3>{dark}</section>
+<section class="light"><h3>GitHub — light theme</h3>{light}</section>
+</body></html>"""
+    fd, path = tempfile.mkstemp(suffix=".html", prefix="card-preview-")
+    with os.fdopen(fd, "w") as f:
+        f.write(page)
+    print(f"preview: {path}")
+    try:
+        subprocess.Popen(["open", path])
+    except Exception:
+        print("open it manually:", path)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--cols", type=int, default=96, help="ASCII resolution (columns)")
     ap.add_argument("--avatar", default=os.path.join(REPO, "avatar_src.png"))
     ap.add_argument("--theme", choices=["dark", "light", "both"], default="both")
+    ap.add_argument("--preview", action="store_true",
+                    help="open both themes side by side in your browser")
     args = ap.parse_args()
 
     art = render_ascii(args.avatar, args.cols)
     print(f"ascii: {args.cols} cols x {len(art)} rows")
+    wrote = {}
     if args.theme in ("dark", "both"):
         out = os.path.join(REPO, "card-dark.svg")
         open(out, "w").write(build_svg("dark", art))
+        wrote["dark"] = out
         print("wrote", out)
     if args.theme in ("light", "both"):
         out = os.path.join(REPO, "card-light.svg")
         open(out, "w").write(build_svg("light", art))
+        wrote["light"] = out
         print("wrote", out)
+
+    if args.preview and wrote:
+        open_preview(wrote)
 
 
 if __name__ == "__main__":
