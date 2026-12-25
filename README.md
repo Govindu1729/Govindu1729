@@ -30,7 +30,7 @@ I'm **Srimaan** — an indie developer at **IIT Gandhinagar** building self-host
 
 ### Upstream
 
-I fork, patch, and upstream. Real open PRs out there right now:
+I fork, patch, and upstream. Real open PRs out there right now. Some of them are:
 
 | Repo | What I sent upstream |
 | :--- | :--- |
