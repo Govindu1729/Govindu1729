@@ -181,7 +181,7 @@ def open_preview(wrote):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cols", type=int, default=96, help="ASCII resolution (columns)")
+    ap.add_argument("--cols", type=int, default=120, help="ASCII resolution (columns)")
     ap.add_argument("--avatar", default=os.path.join(REPO, "avatar_src.png"))
     ap.add_argument("--theme", choices=["dark", "light", "both"], default="both")
     ap.add_argument("--preview", action="store_true",
