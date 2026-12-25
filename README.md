@@ -1,83 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,29&height=140&section=header&text=Govindu%20Srimaan&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=indie%20dev%20%C2%B7%20agents%20%C2%B7%20weird%20web&descAlignY=58&descSize=15" width="100%" alt="header" />
-
-<a href="https://github.com/Govindu1729">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=8B5CF6&center=true&vCenter=true&random=true&width=720&lines=shipping+agentic+systems+that+actually+run;forking%2C+patching%2C+upstreaming;making+campus+tech+less+painful" alt="typing" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Govindu1729/Govindu1729/main/card-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Govindu1729/Govindu1729/main/card-light.svg">
+  <img alt="Govindu Srimaan — terminal profile card" src="https://raw.githubusercontent.com/Govindu1729/Govindu1729/main/card-dark.svg" width="100%">
+</picture>
 
 </div>
 
-<table>
-<tr>
-<td width="38%" valign="top">
+I'm **Srimaan** — an indie developer at **IIT Gandhinagar** building self-hosted LLM infrastructure, agentic runtimes, and the occasional weird web thing. I like systems that stay up, agents that don't hallucinate their way into production, and open source that ships. I fork, patch, and upstream — the best way to learn a codebase is to break it responsibly.
 
-```
-      #     ###  ##########   #
-#     #    ###   ##########   #
-#     ##   ###   ##########   #
-#     ##   ###   ###########  #
-#     ##   ###    ##########  ##
-##    ##   ###    ##########  ##
-##    ##   ####   ##     #######
-##    ##   ####          #######
-##    ##   ####         ########
-##    ###   ##     #    ########
-##    ###   ##    ###   ########
-##    ###         #### #########
-##    ###          ########## ### ###
-##    ###    ##      #   ##      #####
-##     #    # #         #          ####
-##         ## ##                #  #####
-##        ####  #              ## # ####
-##       #####   #            ###   ####
-##      ######    #           ###  # ####
-##     #### ##     #         ####    ####
-##   ####### #      #       #####    #####
-###   ######         ###    #####   ######
-###   ######          ##    #####   ######   #
-###   #######           ##    ###  ########  ##
-```
+> sometimes it works. when it doesn't, I read the source.
 
-```
-┌───────── GITHUB STATS ─────────┐
-│ Commits                  500+ │
-│ Pull Requests              55 │
-│ Stars                       4 │
-│ Repos contributed          11 │
-│ Public repos               34 │
-│ Followers                   5 │
-└────────────────────────────────┘
-```
-
-**Govindu Srimaan**
-
-`indie dev · agents · weird web`
-
-IIT Gandhinagar
-
-</td>
-<td width="62%" valign="top">
-
-### profile.exe
-
-| | |
-| :--- | :--- |
-| **OS** | macOS (Apple Silicon) · occasionally Linux servers |
-| **Editor** | VS Code · terminal when it counts |
-| **Languages** | `TypeScript` `Python` `Rust` `JavaScript` `SQL` |
-| **Building with** | `vLLM` `FastAPI` `Next.js` `Supabase` `Playwright` `MCP` |
-| **Currently** | self-hosted LLM infra · agentic runtimes · campus tech for IITGN |
-| **Research** | fairness–privacy collision in DP-SGD (with Prof. Manisha Padala) |
-| **Philosophy** | sometimes it works. when it doesn't, I read the source. |
-
-### Highlights
-
-* 🛰️ Deployed 27B models with tensor parallelism on dual L40S GPUs (air-gapped)
-* 🦀 MCP-native browser extension — Rust native host + ScreenCaptureKit
-* 📊 IndicBench — live leaderboard, cost-aware scoring, self-serve eval API
-* 🎓 Live campus platforms serving IITGN students
-* 🔬 420-run membership-inference audit across DP-SGD variants
+---
 
 ### Projects
 
@@ -85,18 +20,15 @@ IIT Gandhinagar
 | :--- | :--- | :--- |
 | [private-agent-infrastructure](https://github.com/Govindu1729/private-agent-infrastructure) | `vLLM` `FastAPI` `SQLite` | Self-hosted Qwen 27B on dual L40S GPUs, air-gapped. Event-sourced agent runs, sandboxed tools. |
 | [zen-agentic-ai-extension](https://github.com/Govindu1729/Zen-Agentic-AI-Extension) | `Rust` `JS` | MCP-native browser extension for Zen, ScreenCaptureKit integration. |
+| [indicbench](https://github.com/Govindu1729/indicbench) | `Next.js` `Bun` `Prisma` | India-centric LLM eval platform — live leaderboard, cost-aware scoring, self-serve eval API. |
 | [smartspend](https://github.com/Govindu1729/smartspend) | `Next.js` `Supabase` `Gemini` | Finance PWA with push notifications and AI insights. |
-| [indicbench](https://github.com/Govindu1729/indicbench) | `Next.js` `Bun` `Prisma` | India-centric LLM eval platform — live leaderboard, cost-aware scoring, eval API. |
 | [playlist-liberator](https://github.com/Govindu1729/playlist-liberator) | `Python` `Playwright` | Free Spotify → Apple Music migration, no API keys, no Premium. |
+| [privacy-audit-dro-dpsgd](https://github.com/Govindu1729/privacy-audit-dro-dpsgd) | `Python` `PyTorch` | Research: does DRO's fairness benefit hide a membership-inference cost? (DP-SGD, 420 runs, 3 datasets) |
 | [memory-merge](https://github.com/Govindu1729/memory-merge) | `Next.js` `Web Audio` | Cozy 2048-style photo-merge puzzle, static-exportable to GitHub Pages. |
-
-</td>
-</tr>
-</table>
 
 ---
 
-### Contributions
+### Upstream
 
 I fork, patch, and upstream. Real open PRs out there right now:
 
@@ -118,25 +50,9 @@ I fork, patch, and upstream. Real open PRs out there right now:
   <img src="https://github-profile-trophy-alpha.vercel.app/?username=Govindu1729&column=7&theme=radical&no-frame=true" alt="trophies" />
 </div>
 
-### Stats
-
-<div align="center">
-
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Govindu1729&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&title_color=8B5CF6&icon_color=A78BFA&text_color=EDE9FE&bg_color=0D1117" />
-
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Govindu1729&layout=compact&theme=radical&hide_border=true&langs_count=8&title_color=8B5CF6&text_color=EDE9FE&bg_color=0D1117" />
-
-  <br/>
-
-  <img src="https://streak-stats.demolab.com/?user=Govindu1729&theme=radical&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=EDE9FE" width="52%" />
-
-</div>
-
 ---
 
-### Availability
-
-Open to collabs on systems, open-source, and campus tech.
+### Contact
 
 <div align="center">
 
