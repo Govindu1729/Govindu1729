@@ -30,6 +30,7 @@ except ImportError:
                      "&& /tmp/venv/bin/pip install pillow, then run with /tmp/venv/bin/python")
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAMP = "@%#*+=-:. "
 
 INFO_LINES = [
     ("govindu@srimaan", ""),
@@ -83,7 +84,11 @@ def render_ascii(img_path, cols):
                     if dd < dl:
                         nd += 1
                     n += 1
-            row.append("#" if nd / max(n, 1) > 0.5 else " ")
+            ratio = nd / max(n, 1)  # 0 = all light, 1 = all dark
+            # map ratio to ramp: dark -> dense char, light -> space
+            ci = int(round((1.0 - ratio) * (len(RAMP) - 1)))
+            ci = max(0, min(len(RAMP) - 1, ci))
+            row.append(RAMP[ci])
         lines.append("".join(row).rstrip())
     while lines and not lines[0].strip():
         lines.pop(0)
@@ -186,7 +191,11 @@ def main():
     ap.add_argument("--theme", choices=["dark", "light", "both"], default="both")
     ap.add_argument("--preview", action="store_true",
                     help="open both themes side by side in your browser")
+    ap.add_argument("--ramp", default="@%#*+=-:. ",
+                    help="character ramp, dense (dark) first; space = lightest")
     args = ap.parse_args()
+    global RAMP
+    RAMP = args.ramp
 
     art = render_ascii(args.avatar, args.cols)
     print(f"ascii: {args.cols} cols x {len(art)} rows")
