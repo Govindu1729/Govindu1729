@@ -1,86 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="551" viewBox="0 0 1000 551" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
-<rect width="1000" height="551" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="961" height="518" viewBox="0 0 961 518" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+<rect width="961" height="518" rx="10" fill="#ffffff" stroke="#d0d7de"/>
 <circle cx="22" cy="20" r="5" fill="#ff5f56"/>
 <circle cx="40" cy="20" r="5" fill="#ffbd2e"/>
 <circle cx="58" cy="20" r="5" fill="#27c93f"/>
 <text x="86" y="24" font-size="11" fill="#57606a">govindu1729@github — profile card</text>
-<line x1="0" y1="34" x2="1000" y2="34" stroke="#d0d7de"/>
-<text x="24" y="51" font-size="7.2" fill="#6f42c1" xml:space="preserve">                :@:              :@@*.        :@@=   :*@*+  -@@@@@@@@@@@@.</text>
-<text x="24" y="59" font-size="7.2" fill="#6f42c1" xml:space="preserve">                 ==              -@@@-        .#@*   +%@@+   *@@@@@@@@@@@</text>
-<text x="24" y="68" font-size="7.2" fill="#6f42c1" xml:space="preserve">                 %-              :@@@#         :@:   *@@@@+  @@@@@@@@@@@%</text>
-<text x="24" y="76" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                 :@@@-         .*.:  *@@@@+  =@@@@@@@@@@#</text>
-<text x="24" y="84" font-size="7.2" fill="#6f42c1" xml:space="preserve">                 .=              +@@@*          =:=  -@@@@@  +@@@@@@@@@@#</text>
-<text x="24" y="93" font-size="7.2" fill="#6f42c1" xml:space="preserve">                 ::              +@@@+           .=#+@@@@@@#=@@@@@@@@@@@*</text>
-<text x="24" y="101" font-size="7.2" fill="#6f42c1" xml:space="preserve">                 .:              %@@@+            -@:*@@@@@= *@@@@@@@@@@*</text>
-<text x="24" y="109" font-size="7.2" fill="#6f42c1" xml:space="preserve">                 .:             +@@@@*            =@+#@@@@%:+%@@@@@@@@@@*</text>
-<text x="24" y="117" font-size="7.2" fill="#6f42c1" xml:space="preserve">                  .             %@@@@#            +@@@@@%%@%@@@@@@@@@@@@#</text>
-<text x="24" y="126" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                #@@@@#            =@@@%%@@@@@@@@@@@@@@@@@@=</text>
-<text x="24" y="134" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                *@@@@#            :@#%@@@@@@@@@@@@@@@@@@@@@#</text>
-<text x="24" y="142" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                *@@@@%            .@%@@@@@@@@@@@@@@@@@@@@@@@-    :#+:</text>
-<text x="24" y="151" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                %@@@@@            -@@@@@%++++=::-+@@@@@@@@@@#    #@@+</text>
-<text x="24" y="159" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                @@@@@@            %@@%=:.          +@@@@@@@@@:  .@@@%.</text>
-<text x="24" y="167" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                @@@@@@:           +@@=             .@@@@@@@@%   -@@@@+</text>
-<text x="24" y="175" font-size="7.2" fill="#6f42c1" xml:space="preserve">                               .@@@@@@+            @%:             :+@@@@@@@+   =@@@@#.</text>
-<text x="24" y="184" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                @@@@@@+           :%-   ...--:   .-+#%@@@@@@=   +@@@@+</text>
-<text x="24" y="192" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                %@@@@@#           ..    . =+:   -::+###@@#+#+   *@@@@+</text>
-<text x="24" y="200" font-size="7.2" fill="#6f42c1" xml:space="preserve">                                *@@@%+*           ..           .#+*=*%%@@=@@+   *@@@@#</text>
-<text x="24" y="209" font-size="7.2" fill="#6f42c1" xml:space="preserve">                  +             +@@@@+ :-                       *@%-. -#*#@@#   @@@@@#</text>
-<text x="24" y="217" font-size="7.2" fill="#6f42c1" xml:space="preserve">                  *.            -@@@@@. :+         .-           *@@@**@@@@@@+   @@@@@#</text>
-<text x="24" y="225" font-size="7.2" fill="#6f42c1" xml:space="preserve">                  +=            -@@@@@   :          %.   == ==:-%%@@@@@@@@@@+   @@@@@#</text>
-<text x="24" y="233" font-size="7.2" fill="#6f42c1" xml:space="preserve">                  -%            :@@@@*  :-     .=.  %*.  =*.     :%@@@@@@@@@#- .@@@@@%.</text>
-<text x="24" y="242" font-size="7.2" fill="#6f42c1" xml:space="preserve">                  :@-            @@@%          .+@#+%@:=:        :@@@@@@@@@@@+ .@@@@@@.</text>
-<text x="24" y="250" font-size="7.2" fill="#6f42c1" xml:space="preserve">                   %-            #@%:           #@@@+%:+@:    .+*@@@@@@@@@@@@*  @@@@@@-</text>
-<text x="24" y="258" font-size="7.2" fill="#6f42c1" xml:space="preserve">  :.              .@=            --             .%@%%@+ :*=:  :=@@@@@@@@@@@@@@  @@@@@@+</text>
-<text x="24" y="266" font-size="7.2" fill="#6f42c1" xml:space="preserve">  +=               #+.                          .@@@@@@#**+==-#%@@@@@@+=%@@@%-.=@@@@@@%</text>
-<text x="24" y="275" font-size="7.2" fill="#6f42c1" xml:space="preserve">  #+              .##:                           ::+*%@@@@@:.-%%++@@@%::*++@@% .=++#%@@-</text>
-<text x="24" y="283" font-size="7.2" fill="#6f42c1" xml:space="preserve"> =@+               =% .                :-:    ::=:+..=-:=+=.:.: .#@@@-%@@%@+++  :...  ::..  :##@@%*-</text>
-<text x="24" y="291" font-size="7.2" fill="#6f42c1" xml:space="preserve"> +@#               #@-*#             =*::.-=-       +%+++.   .    .--++@%+:.  .-.:      :.::*@@@@@@@#-</text>
-<text x="24" y="300" font-size="7.2" fill="#6f42c1" xml:space="preserve"> +@%.              *@@%%-          =%#.++. .-=+:    : .-#%=         -==#=. .  :.::      . .:..+@@@@@@@#-</text>
-<text x="24" y="308" font-size="7.2" fill="#6f42c1" xml:space="preserve"> *@@*               %%%+.        .*%-+#=#.     ---.      -%#.    .-+*+:.     . .-.       .:   -+@@@@@@@@=</text>
-<text x="24" y="316" font-size="7.2" fill="#6f42c1" xml:space="preserve"> @@@+              .+=:         :##.:%@%#:        ::.:     -*- -+#==         . ..       -*:  =::@%@@@@@@@-</text>
-<text x="24" y="324" font-size="7.2" fill="#6f42c1" xml:space="preserve">.@@@+              ::          -@%-  :@@@+:          ..:..   ++#+:.          .. .       %:  =..+++@@@@@@@%</text>
-<text x="24" y="333" font-size="7.2" fill="#6f42c1" xml:space="preserve">=@@@=                        .*@@@%= .+%@@+.              . .+=:              .        +*. =.:=.+#@@@@@@@@:</text>
-<text x="24" y="341" font-size="7.2" fill="#6f42c1" xml:space="preserve">-@@@+                       :%@@@@@%  :.*@%:                *%           .     .   .. %:%.:.=-.++-@@@@@@@@%</text>
-<text x="24" y="349" font-size="7.2" fill="#6f42c1" xml:space="preserve"> @@@*         .            =@@@@@@@@:    =%@=              =..                 .:  ..-@#*. .:-+=.-@@@@@@@@@:</text>
-<text x="24" y="358" font-size="7.2" fill="#6f42c1" xml:space="preserve">.%@@*         -           -%@@@@@@@@*     -%@%..          .  .                  -#: .%@@=-.:=*-:.%%#@@@@@@@+</text>
-<text x="24" y="366" font-size="7.2" fill="#6f42c1" xml:space="preserve">.@@@#         =.         -%@@@@@@@@@#      .+@%:                .             . .:-*=*@@:  *:.  -@#+@@@@@@@@.</text>
-<text x="24" y="374" font-size="7.2" fill="#6f42c1" xml:space="preserve">+@@@%         .=        :%@@@@@@@%%@@        =%%:  .      .                ::    .-*+@@@. +..   **:+@@@@@@@@+</text>
-<text x="24" y="382" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@*          :      :+%@@@@@@%= #@@:        .%@#...                        ...  :%@@@@...    -%+ .*@@@@@@@#</text>
-<text x="24" y="391" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@#            ..  .=*#%@@@%+.  *@@-          #@#:.      **.  .            --.  :@@@@@ : .  .%:= .*@@@@@@@@-</text>
-<text x="24" y="399" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@#            ..:==+%@@@#+     =@@:           #@#....          -:           +:%@@@@%#      +-.. :#%@@@@@@@#</text>
-<text x="24" y="407" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@*           :-..+%%@@## :     *@@:           .+@@*.            -+.    :    .#@@%@#%@=    ==  ...%%@@@@@@@@-</text>
-<text x="24" y="416" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@*.        :#-..=++@@@=@:-:    .@@:             :%@#..     .     :=+:      .*@##==+%@@=  ::    .. #@@@@@@@@%</text>
-<text x="24" y="424" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@=         :+.:*%%%%@@-@:..     +@.              .%@%+..    .     ..=-=*=:..*%#+--:+@@:  .  .. .  -@@@@@@@@@-</text>
-<text x="24" y="432" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@#         -=++#=+@@@@#-@:        :                 +@@+:               .:+==+*==#=+#@@-..     .  .=%@@@@@@@@*.</text>
-<text x="24" y="440" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@+                @@@@*+@#      .+                   =@#+*+     .         +..+*==+=#%@@*       .:+:-@@@@@@@@@@%</text>
-<text x="24" y="449" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@+.              :@@@@#@@@.     +=                    :%%@%               %=.#%%%%###@@% :.     -=##*@@@@@@@@@@-</text>
-<text x="24" y="457" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@+              %@@@@#@@@+     %.                     .%@@+.        .  . +@%===@@@@@@@+        .+%#*@@@@@@@@@@*</text>
-<text x="24" y="465" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@#*             -@@@@@@@@@+ . ..@.       .  +            -+@%#=:       :. .=+%%*%%#@@@@-         **@*%@@@@@@@@@#</text>
-<text x="24" y="473" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@=..            *@@@@@@@@@#.*: -@:          *=.            .+*%@+=. . ..  :+ :.:+#@@@@*       . :+*@@#@@@@@@@@@@</text>
-<text x="24" y="482" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@+:            =@@@@@@@@@@+=  #%           #.  .          .:::+@%==:::::: =: --=@@@@@=+.    .=++=+%@%@@@@@@@@@@=</text>
-<text x="24" y="490" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@*-            :@@@@@@@@@@#+ +@-.          -:  :.          +#.::#%****...-  ::*%@@@@@%       #@@@@#@#@@@@@@@@@@%</text>
-<text x="560" y="56" font-size="13.5" font-weight="bold" fill="#6f42c1">govindu@srimaan</text>
-<text x="560" y="78" font-size="12.5" fill="#57606a">─────────────────────</text>
-<text x="560" y="100" font-size="12.5" fill="#57606a">OS:</text>
-<text x="678" y="100" font-size="12.5" fill="#1f2328">macOS 27.4 (Apple Silicon)</text>
-<text x="560" y="122" font-size="12.5" fill="#57606a">IDE:</text>
-<text x="678" y="122" font-size="12.5" fill="#1f2328">VS Code · terminal when it counts</text>
-<text x="560" y="144" font-size="12.5" fill="#57606a">Languages:</text>
-<text x="678" y="144" font-size="12.5" fill="#1f2328">TypeScript · Python · Rust · SQL</text>
-<text x="560" y="166" font-size="12.5" fill="#57606a">Infra:</text>
-<text x="678" y="166" font-size="12.5" fill="#1f2328">vLLM · FastAPI · Supabase · Docker</text>
-<text x="560" y="188" font-size="12.5" fill="#57606a">Agents:</text>
-<text x="678" y="188" font-size="12.5" fill="#1f2328">MCP · event-sourced runs · sandboxed tools</text>
-<text x="560" y="210" font-size="12.5" fill="#57606a">Research:</text>
-<text x="678" y="210" font-size="12.5" fill="#1f2328">DP-SGD fairness–privacy audits</text>
-<text x="560" y="232" font-size="12.5" fill="#57606a">Campus:</text>
-<text x="678" y="232" font-size="12.5" fill="#1f2328">IIT Gandhinagar — building for students</text>
-<text x="560" y="253" font-size="12.5" fill="#57606a">Mantra:</text>
-<text x="678" y="253" font-size="12.5" fill="#1f2328">sometimes it works. when it doesn&#x27;t, I read the source.</text>
-<line x1="0" y1="503" x2="1000" y2="503" stroke="#d0d7de"/>
-<text x="24" y="529" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">500+</tspan> commits</text>
-<text x="174" y="529" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">55</tspan> PRs</text>
-<text x="324" y="529" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">34</tspan> repos</text>
-<text x="474" y="529" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">4</tspan> stars</text>
-<text x="624" y="529" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">5</tspan> followers</text>
+<line x1="0" y1="34" x2="961" y2="34" stroke="#d0d7de"/>
+<text x="24" y="51" font-size="7.2" fill="#6f42c1" xml:space="preserve">               -*              #@#.        *@+   -#@#   %@@@@@@@@@@+</text>
+<text x="24" y="59" font-size="7.2" fill="#6f42c1" xml:space="preserve">                *              *@@=        -@#   +@@@.  =@@@@@@@@@@+</text>
+<text x="24" y="68" font-size="7.2" fill="#6f42c1" xml:space="preserve">                +              *@@+         @:   *@@@*. *@@@@@@@@@@-</text>
+<text x="24" y="76" font-size="7.2" fill="#6f42c1" xml:space="preserve">                .              #@@=         ==-  +@@@@: .@@@@@@@@@@-</text>
+<text x="24" y="84" font-size="7.2" fill="#6f42c1" xml:space="preserve">                *             .@@@+          :-: +@@@@+:+@@@@@@@@@@:</text>
+<text x="24" y="93" font-size="7.2" fill="#6f42c1" xml:space="preserve">                -             -@@@+           =@+%@@@@@:+@@@@@@@@@@.</text>
+<text x="24" y="101" font-size="7.2" fill="#6f42c1" xml:space="preserve">                =            .%@@@+           -@:+@@@@*.+@@@@@@@@@@:</text>
+<text x="24" y="109" font-size="7.2" fill="#6f42c1" xml:space="preserve">                .            -@@@@#           =@@@@@@@*#@@@@@@@@@@%:</text>
+<text x="24" y="117" font-size="7.2" fill="#6f42c1" xml:space="preserve">                             =@@@@#           +@@@%@%@@@@@@@@@@@@@@%-</text>
+<text x="24" y="126" font-size="7.2" fill="#6f42c1" xml:space="preserve">                             :@@@@#           -@@@@@@@@@@@@@@@@@@@@@@+</text>
+<text x="24" y="134" font-size="7.2" fill="#6f42c1" xml:space="preserve">                             :@@@@%           :@@@@@@@@@@@@@@@@@@@@@@@:    :+-</text>
+<text x="24" y="142" font-size="7.2" fill="#6f42c1" xml:space="preserve">                             =@@@@@           -@@@@@*+=+=--=*@@@@@@@@@#    @@%.</text>
+<text x="24" y="151" font-size="7.2" fill="#6f42c1" xml:space="preserve">                             +@@@@@           %@@%=.          *@@@@@@@@:  -@@@=</text>
+<text x="24" y="159" font-size="7.2" fill="#6f42c1" xml:space="preserve">                             +@@@@@:          =@@=            =@@@@@@@#   +@@@%.</text>
+<text x="24" y="167" font-size="7.2" fill="#6f42c1" xml:space="preserve">                             +@@@@@+          .@%:            .*@@@@@@+   +@@@@:</text>
+<text x="24" y="175" font-size="7.2" fill="#6f42c1" xml:space="preserve">                             +@@@@@+          :*.   ..=-:   .+*##%@@@@=   #@@@@</text>
+<text x="24" y="184" font-size="7.2" fill="#6f42c1" xml:space="preserve">                             =@@@@@%                .=+-  .*.:+##@%%+#=   #@@@@.</text>
+<text x="24" y="192" font-size="7.2" fill="#6f42c1" xml:space="preserve">                :            :@@@%:::                      ##*.:-%@+%@*   %@@@@:</text>
+<text x="24" y="200" font-size="7.2" fill="#6f42c1" xml:space="preserve">                =:           .@@@@%. =.        ..          +@@*.-##%@@#   @@@@@:</text>
+<text x="24" y="209" font-size="7.2" fill="#6f42c1" xml:space="preserve">                :#            @@@@@   =        .%    . -=--%@@@#@@@@@@+   @@@@@-</text>
+<text x="24" y="217" font-size="7.2" fill="#6f42c1" xml:space="preserve">                 *:           @@@@#   :     :   %+  :*-    -=%@@@@@@@@#:  @@@@@=</text>
+<text x="24" y="225" font-size="7.2" fill="#6f42c1" xml:space="preserve">                 #+           #@@@.         *%+-%@-:        .@@@@@@@@@@+ .@@@@@+</text>
+<text x="24" y="233" font-size="7.2" fill="#6f42c1" xml:space="preserve">                 =#           =@@=          =@@@*%:%*     =+%@@@@@@@@@@*  @@@@@*</text>
+<text x="24" y="242" font-size="7.2" fill="#6f42c1" xml:space="preserve">  .              +%           .*:           .#@%#@- **:  -+@@@@@@@@@@@@@  @@@@@%</text>
+<text x="24" y="250" font-size="7.2" fill="#6f42c1" xml:space="preserve">  #:             -@.                         %@@@@@**#++=+#@@@@@@-@@@@%+.=@@@@@@:</text>
+<text x="24" y="258" font-size="7.2" fill="#6f42c1" xml:space="preserve">  #:             =++                         --++%@@@@=..%#++@@@+-##*%%% :==+#%@+       ..</text>
+<text x="24" y="266" font-size="7.2" fill="#6f42c1" xml:space="preserve"> =@-              @= .             .-=::...:===..=::=-: .. .+%@#+@@@@*:- :... ..: .  -#@@%%*.</text>
+<text x="24" y="275" font-size="7.2" fill="#6f42c1" xml:space="preserve"> -@+             =@#*@           .++. .-=-.     +*++*  .      .+=+@=:.  .-.    .   .:+%@@@@@@*.</text>
+<text x="24" y="283" font-size="7.2" fill="#6f42c1" xml:space="preserve"> +@%             :%@@%:         =#*.+*   -+=.   .  :*#=        =++=.    ..-        .-. *@@@@@@@+</text>
+<text x="24" y="291" font-size="7.2" fill="#6f42c1" xml:space="preserve"> *@@-             #%%-        .*%-+@+*.     ::-.     -#+   .==*=.      . .-       :=   =+@@@@@@@#</text>
+<text x="24" y="300" font-size="7.2" fill="#6f42c1" xml:space="preserve">.@@@             .-:         =%#  *@@@-        ..:.    .*:**==         .         =+  .= +%@@@@@@@*</text>
+<text x="24" y="308" font-size="7.2" fill="#6f42c1" xml:space="preserve">-@@@:             .         +@@%-  #@@%:           :..  :*+...          .       .#. .= +:+@@@@@@@@.</text>
+<text x="24" y="316" font-size="7.2" fill="#6f42c1" xml:space="preserve">=@@@:                     .#@@@@@  -+%@+              ..*-                     :-# .=:-.++%@@@@@@@+</text>
+<text x="24" y="324" font-size="7.2" fill="#6f42c1" xml:space="preserve">.@@@:                    :%@@@@@@-   .*@=             .+-                :.   .#*# .--:-=.@@@@@@@@%</text>
+<text x="24" y="333" font-size="7.2" fill="#6f42c1" xml:space="preserve"> %@@:        -          :#@@@@@@@#     *@+.           .                 . :. ..%@*:..-=: :@@@@@@@@@:</text>
+<text x="24" y="341" font-size="7.2" fill="#6f42c1" xml:space="preserve">.@@@-        -         -%@@@@@@@@%      -%%-                              .-*:*%@+  =:   #%-*@@@@@@#</text>
+<text x="24" y="349" font-size="7.2" fill="#6f42c1" xml:space="preserve">*@@@-         -       :@@@@@@@@#@@       .%@+  .     .                  . .=-##@@- :.   .@-:*@@@@@@@.</text>
+<text x="24" y="358" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@:         .     .+%@@@@@@+:-@@:        +@%...                      ...  +@@@@-..    #*: +@@@@@@@=</text>
+<text x="24" y="366" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@-           .  .-*%@@@@*:  :@@-         =@#-.     :*:  .           -:: .#@@@@:. .  -*:  +@@@@@@@%</text>
+<text x="24" y="374" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@:           ..=-+%%@@*=    .@@:         .=@@-.           =-      .   ::@@@@%@.     *... *#@@@@@@@-</text>
+<text x="24" y="382" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@-         --..:*%@@+# :    .@@:           -#@#:           :+:        =@@%*%@@#    +   ..-+@@@@@@@%.</text>
+<text x="24" y="391" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@-        :*. =%+%@@=@--.    *@:             *@#= .    .    :=+..=.  .+%#+:.+@@:  :.  ..  +@@@@@@@@=</text>
+<text x="24" y="399" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@*        .:=+##%@@@%:@:      .+               +@%:     : .     .-::===+%=*-=.@@        .  =#@@@@@@@%</text>
+<text x="24" y="407" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@=        :----.#@@@*=@=      .                 :@@==.              =.::-+=%##@@+.     .  :+@@@@@@@@@+</text>
+<text x="24" y="416" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@:              #@@@+#@@     .%                  .%#@@:             %.:@@#*+=#%@# :.    -+++#@@@@@@@@@=</text>
+<text x="24" y="424" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@*.            :@@@@%@@@:    -=                   .#@@+             #@*+#+@@@@@@+       .:%*%@@@@@@@@@*</text>
+<text x="24" y="432" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@%:            *@@@@%@@@+  . +-         ::          =+@#+:.    . .. .+#@#+@#%@@@=       .-#@+%@@@@@@@@@</text>
+<text x="24" y="440" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@-:           :@@@@@@@@@+.=. #+         -*            :+#%%=:   ..  := :=-+@@@@#        .-+@@#@@@@@@@@@:</text>
+<text x="24" y="449" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@#-            %@@@@@@@@@-- =@-         +-.:           ...+%*+-:  .:.:.: .+@@@@*-  .::-+==+@@#@@@@@@@@@*</text>
+<text x="24" y="457" font-size="7.2" fill="#6f42c1" xml:space="preserve">@@@@+            %@@@@@@@@@*::%%.         .* .+.        .-*..-*#+++==. ...:%@@@@@@.     :%@@%#@#@@@@@@@@@@</text>
+<text x="521" y="56" font-size="13.5" font-weight="bold" fill="#6f42c1">govindu@srimaan</text>
+<text x="521" y="78" font-size="12.5" fill="#57606a">─────────────────────</text>
+<text x="521" y="100" font-size="12.5" fill="#57606a">OS:</text>
+<text x="639" y="100" font-size="12.5" fill="#1f2328">macOS 27.4 (Apple Silicon)</text>
+<text x="521" y="122" font-size="12.5" fill="#57606a">IDE:</text>
+<text x="639" y="122" font-size="12.5" fill="#1f2328">VS Code · terminal when it counts</text>
+<text x="521" y="144" font-size="12.5" fill="#57606a">Languages:</text>
+<text x="639" y="144" font-size="12.5" fill="#1f2328">TypeScript · Python · Rust · SQL</text>
+<text x="521" y="166" font-size="12.5" fill="#57606a">Infra:</text>
+<text x="639" y="166" font-size="12.5" fill="#1f2328">vLLM · FastAPI · Supabase · Docker</text>
+<text x="521" y="188" font-size="12.5" fill="#57606a">Agents:</text>
+<text x="639" y="188" font-size="12.5" fill="#1f2328">MCP · event-sourced runs · sandboxed tools</text>
+<text x="521" y="210" font-size="12.5" fill="#57606a">Research:</text>
+<text x="639" y="210" font-size="12.5" fill="#1f2328">DP-SGD fairness–privacy audits</text>
+<text x="521" y="232" font-size="12.5" fill="#57606a">Campus:</text>
+<text x="639" y="232" font-size="12.5" fill="#1f2328">IIT Gandhinagar — building for students</text>
+<text x="521" y="253" font-size="12.5" fill="#57606a">Mantra:</text>
+<text x="639" y="253" font-size="12.5" fill="#1f2328">sometimes it works. when it doesn&#x27;t, I read the source.</text>
+<line x1="0" y1="470" x2="961" y2="470" stroke="#d0d7de"/>
+<text x="24" y="496" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">538</tspan> commits</text>
+<text x="174" y="496" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">55</tspan> PRs</text>
+<text x="324" y="496" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">34</tspan> repos</text>
+<text x="474" y="496" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">3</tspan> stars</text>
+<text x="624" y="496" font-size="12" fill="#1f2328"><tspan font-weight="bold" fill="#6f42c1">5</tspan> followers</text>
 </svg>

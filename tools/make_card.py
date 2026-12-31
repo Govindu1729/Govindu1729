@@ -45,8 +45,50 @@ INFO_LINES = [
     ("Mantra", "sometimes it works. when it doesn't, I read the source."),
 ]
 
+# Fallback stats — used when --stats is not given and the network is down.
+# Prefer: python3 tools/make_card.py --stats auto  (fetches live numbers)
 STATS = [("commits", "500+"), ("PRs", "55"), ("repos", "34"),
          ("stars", "4"), ("followers", "5")]
+
+
+def parse_stats_arg(value):
+    """Parse 'commits=547,stars=3' or 'auto' into [(key, value), ...]."""
+    if value == "auto":
+        return fetch_live_stats()
+    pairs = []
+    for part in value.split(","):
+        if "=" not in part:
+            continue
+        k, v = part.split("=", 1)
+        pairs.append((k.strip(), v.strip()))
+    return pairs
+
+
+def fetch_live_stats():
+    """Pull live numbers from the GitHub API. Falls back to hardcoded STATS."""
+    import json
+    import urllib.request
+
+    def get(url):
+        req = urllib.request.Request(url, headers={"User-Agent": "make-card"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            return json.load(r)
+
+    try:
+        me = get("https://api.github.com/users/Govindu1729")
+        search = get("https://api.github.com/search/repositories?q=user:Govindu1729")
+        commits = get("https://api.github.com/search/commits?q=author:Govindu1729")
+        stars = sum(r["stargazers_count"] for r in search.get("items", []))
+        return [
+            ("commits", str(commits.get("total_count", "?"))),
+            ("PRs", "55"),  # not exposed by the public API without auth; keep manual
+            ("repos", str(me.get("public_repos", "?"))),
+            ("stars", str(stars)),
+            ("followers", str(me.get("followers", "?"))),
+        ]
+    except Exception as e:
+        print(f"stats: live fetch failed ({e}); using fallback")
+        return list(STATS)
 
 
 def render_ascii(img_path, cols):
@@ -193,9 +235,13 @@ def main():
                     help="open both themes side by side in your browser")
     ap.add_argument("--ramp", default="@%#*+=-:. ",
                     help="character ramp, dense (dark) first; space = lightest")
+    ap.add_argument("--stats", default=None,
+                    help="stats strip as 'commits=547,stars=3,...' or 'auto' to fetch live")
     args = ap.parse_args()
-    global RAMP
+    global RAMP, STATS
     RAMP = args.ramp
+    if args.stats:
+        STATS = parse_stats_arg(args.stats)
 
     art = render_ascii(args.avatar, args.cols)
     print(f"ascii: {args.cols} cols x {len(art)} rows")
