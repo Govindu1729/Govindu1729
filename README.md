@@ -44,6 +44,14 @@ I fork, patch, and upstream. Real open PRs out there right now. Some of them are
 
 ---
 
+### Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Govindu1729&theme=github-compact&hide_border=true&bg_color=0d1117&color=a78bfa&line=a78bfa&point=ffbd2e&area=true&area_color=a78bfa" alt="contribution activity — last 31 days" width="100%" />
+</p>
+
+---
+
 ### Trophies
 
 <div align="center">
